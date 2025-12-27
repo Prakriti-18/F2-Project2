@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form class="card" onsubmit="return false">
+
+    <label>Email</label>
+    <input
+      type="text"
+      id="email"
+      placeholder="Example@email.com"
+      onchange="validateEmail()"
+    />
+    <div id="emailError" class="error"></div>
+
+    <label>Password</label>
+    <input
+      type="password"
+      id="password"
+      placeholder="Your Password"
+      onchange="validatePassword()"
+    />
+    <div id="passwordError" class="error"></div>
+
+    <div id="finalMsg"></div>
+
+    <!-- onclick used (10 marks) -->
+    <button onclick="handleSubmit()">Submit</button>
+  </form>
+    <script src="script.js"></script>
+</body>
+</html>

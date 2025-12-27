@@ -1,0 +1,52 @@
+body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 40px;
+      width: 500px;
+      border-radius: 6px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      font-size: 18px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid black;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    .error {
+      color: red;
+      font-size: 16px;
+      margin-top: 8px;
+    }
+
+    .success {
+      color: green;
+      font-size: 18px;
+      margin-top: 15px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 8px 30px;
+      font-size: 16px;
+      border: 2px solid black;
+      background: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
